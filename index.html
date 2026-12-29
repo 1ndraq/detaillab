@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DetailLab | Studio detailingu samochodowego w Warszawie</title>
+  <meta name="description" content="Detailing zewnętrzny i wnętrza, korekta lakieru, powłoki ceramiczne i folie ochronne PPF. Sprawdź ceny i umów wizytę w studiu DetailLab w Warszawie.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="DetailLab">
+  <meta property="og:title" content="DetailLab | Perfekcja zaczyna się od detali">
+  <meta property="og:description" content="Korekta lakieru, powłoki ceramiczne, folie PPF i detailing wnętrza. Studio w Warszawie.">
+  <!-- Po publikacji warto podać tu pełny adres URL (patrz README). -->
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "DetailLab",
+    "description": "Studio detailingu samochodowego: korekta lakieru, powłoki ceramiczne, folie PPF, detailing wnętrza.",
+    "address": { "@type": "PostalAddress", "streetAddress": "ul. Polerska 12", "addressLocality": "Warszawa", "addressCountry": "PL" },
+    "openingHours": ["Mo-Fr 08:00-18:00", "Sa 09:00-14:00"],
+    "priceRange": "250-13900 PLN"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-hex" viewBox="0 0 28 32"><path d="M14 1.6 26.5 8.8v14.4L14 30.4 1.5 23.2V8.8z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M14 9.5v13M14 9.5l5.6 3.2v6.6L14 22.5" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+    <symbol id="i-star" viewBox="0 0 20 20"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.600 7.700l5.800-.8z" fill="currentColor"/></symbol>
+    <symbol id="i-up" viewBox="0 0 20 20"><path d="M10 17V3.500M4 9.500l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.800"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 20 20"><path d="m13 3-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.800"/></symbol>
+    <symbol id="i-next" viewBox="0 0 20 20"><path d="m7 3 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.800"/></symbol>
+    <symbol id="i-close" viewBox="0 0 20 20"><path d="m4 4 12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.800"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.700"/><circle cx="12" cy="12" r="4.200" fill="none" stroke="currentColor" stroke-width="1.700"/><circle cx="17" cy="7" r="1.200" fill="currentColor"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.500 21v-8h2.700l.5-3.200h-3.200V7.900c0-.9.4-1.700 1.800-1.700h1.500V3.400S15.500 3.100 14.300 3.100c-2.500 0-4.100 1.500-4.100 4.300v2.400H7.300V13h2.900v8z" fill="currentColor"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.500" y="5.500" width="19" height="13" rx="3.500" fill="none" stroke="currentColor" stroke-width="1.700"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></symbol>
+  </svg>
+
+  <!-- ============ Nagłówek ============ -->
+  <header class="header" data-header>
+    <div class="header__inner wrap">
+      <a class="logo" href="#gora" aria-label="DetailLab, początek strony">
+        <svg class="logo__mark" aria-hidden="true"><use href="#i-hex"/></svg>
+        <span>DetailLab</span>
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-burger>
+        <span class="visually-hidden" data-burger-label>Otwórz menu</span>
+        <span class="burger__bar" aria-hidden="true"></span>
+        <span class="burger__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Główna nawigacja" data-menu>
+        <ul class="nav__list">
+          <li><a href="#o-nas">O nas</a></li>
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--gold btn--small" href="#rezerwacja">Umów wizytę</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="tresc">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="gora" aria-labelledby="hero-title">
+      <picture class="hero__media">
+        <source media="(max-width: 47.99em)" srcset="assets/img/hero-mobile.webp" width="1080" height="1620">
+        <img src="assets/img/hero-1400.webp" srcset="assets/img/hero-1400.webp 1400w, assets/img/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Grafitowe coupé w studiu detailingu, w lakierze odbija się sufit z heksagonalnych lamp LED" fetchpriority="high">
+      </picture>
+      <div class="hero__content wrap">
+        <p class="hero__brand">DetailLab</p>
+        <h1 class="hero__title" id="hero-title">Perfekcja zaczyna się od detali.</h1>
+        <p class="hero__lead">Korygujemy, zabezpieczamy i&nbsp;pielęgnujemy samochody w&nbsp;warszawskim studiu. Jedno auto na stanowisku, jeden opiekun od przyjęcia do odbioru.</p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="#uslugi">Nasze usługi</a>
+          <a class="btn btn--line" href="#rezerwacja">Umów wizytę</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ O nas ============ -->
+    <section class="section about" id="o-nas" aria-labelledby="about-title">
+      <div class="wrap about__grid">
+        <h2 class="title about__title" id="about-title">Pracujemy wolniej, żeby efekt został na&nbsp;dłużej</h2>
+        <div class="about__text">
+          <p>DetailLab prowadzi zespół, który zaczynał od przygotowywania aut do wystaw i&nbsp;sesji zdjęciowych. Tam nauczyliśmy się jednego: lakier wygląda dobrze dopiero wtedy, gdy wytrzymuje światło lampy inspekcyjnej z&nbsp;kilkunastu centymetrów.</p>
+          <p>Dlatego każdy samochód oglądamy pod lampą dwa razy, przed pracą i&nbsp;po niej. Dostajesz pomiar grubości lakieru, zdjęcia i&nbsp;jasną informację, co da się poprawić, a&nbsp;czego lepiej nie ruszać.</p>
+        </div>
+      </div>
+
+      <figure class="about__photo reveal">
+        <img src="assets/img/rear-1600.webp" srcset="assets/img/rear-800.webp 800w, assets/img/rear-1600.webp 1600w" sizes="100vw" width="1600" height="1066" loading="lazy" decoding="async" alt="Tył grafitowego coupé na stanowisku pod heksagonalnym oświetleniem">
+      </figure>
+
+      <div class="wrap">
+        <dl class="stats" data-stats>
+          <div class="stats__item"><dt>aut przygotowanych od 2016 roku</dt><dd data-count="2400" data-suffix="+">2&nbsp;400+</dd></div>
+          <div class="stats__item"><dt>lat doświadczenia zespołu</dt><dd data-count="10">10</dd></div>
+          <div class="stats__item"><dt>klientów wraca na kolejną usługę</dt><dd data-count="87" data-suffix="%">87%</dd></div>
+          <div class="stats__item"><dt>lat gwarancji na folię PPF</dt><dd data-count="8">8</dd></div>
+        </dl>
+
+        <div class="why">
+          <h3 class="why__title">Dlaczego DetailLab</h3>
+          <ul class="why__list">
+            <li><h4>Pomiar przed polerowaniem</h4><p>Mierzymy grubość lakieru na każdym elemencie. Wiemy, ile można bezpiecznie zebrać.</p></li>
+            <li><h4>Cena ustalona z&nbsp;góry</h4><p>Po oględzinach dostajesz kwotę na piśmie. Bez Twojej zgody nic do niej nie dopisujemy.</p></li>
+            <li><h4>Ogrzewane, czyste stanowiska</h4><p>Powłoki i&nbsp;folie kładziemy w&nbsp;stałej temperaturze, z&nbsp;filtrowanym powietrzem.</p></li>
+            <li><h4>Opieka po odbiorze</h4><p>Po miesiącu zapraszamy na bezpłatną kontrolę i&nbsp;pokazujemy, jak myć auto, żeby go nie porysować.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Lampa inspekcyjna ============ -->
+    <section class="lamp" aria-labelledby="lamp-title" data-lamp>
+      <div class="wrap lamp__head">
+        <h2 class="title" id="lamp-title">Tak wygląda lakier pod naszą lampą</h2>
+        <p>Przesuń lampę po masce. Po lewej widać rysy po myjni automatycznej, po prawej ten sam lakier po korekcie.</p>
+      </div>
+      <div class="lamp__stage" data-lamp-stage>
+        <img src="assets/img/clean-1800.webp" srcset="assets/img/clean-1000.webp 1000w, assets/img/clean-1800.webp 1800w" sizes="100vw" width="1800" height="1012" loading="lazy" decoding="async" alt="Czarna maska samochodu z odbiciem lamp heksagonalnych">
+        <canvas class="lamp__canvas" data-lamp-canvas aria-hidden="true"></canvas>
+        <span class="lamp__tag lamp__tag--before" aria-hidden="true">Przed korektą</span>
+        <span class="lamp__tag lamp__tag--after" aria-hidden="true">Po korekcie</span>
+      </div>
+      <div class="wrap lamp__control">
+        <label for="lamp-range">Granica korekty</label>
+        <input id="lamp-range" type="range" min="0" max="100" value="58" data-lamp-range>
+      </div>
+    </section>
+
+    <!-- ============ Usługi ============ -->
+    <section class="section services" id="uslugi" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="title" id="services-title">Usługi</h2>
+          <p>Ceny dotyczą auta klasy kompakt. Dokładną kwotę podajemy po bezpłatnych oględzinach.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service">
+            <div class="service__media reveal"><img src="assets/img/exterior-1200.webp" srcset="assets/img/exterior-800.webp 800w, assets/img/exterior-1200.webp 1200w" sizes="(min-width: 62em) 58vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Granatowe auto pokryte kroplami wody po myciu"></div>
+            <div class="service__body">
+              <h3>Detailing zewnętrzny</h3>
+              <p>Bezpieczne mycie na dwa wiadra, dekontaminacja, glinkowanie i&nbsp;wosk. Także felgi, wnęki i&nbsp;uszczelki.</p>
+              <div class="service__foot"><p class="price">od 350&nbsp;zł</p><a class="link" href="#rezerwacja" data-book="Detailing zewnętrzny">Zarezerwuj<span class="visually-hidden"> detailing zewnętrzny</span></a></div>
+            </div>
+          </article>
+
+          <article class="service">
+            <div class="service__media reveal"><img src="assets/img/interior-1200.webp" srcset="assets/img/interior-800.webp 800w, assets/img/interior-1200.webp 1200w" sizes="(min-width: 62em) 40vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Wnętrze samochodu z tapicerką w kolorze koniaku"></div>
+            <div class="service__body">
+              <h3>Detailing wnętrza</h3>
+              <p>Pranie tapicerki, czyszczenie i&nbsp;odżywienie skóry, plastiki bez tłustego połysku, neutralny zapach.</p>
+              <div class="service__foot"><p class="price">od 500&nbsp;zł</p><a class="link" href="#rezerwacja" data-book="Detailing wnętrza">Zarezerwuj<span class="visually-hidden"> detailing wnętrza</span></a></div>
+            </div>
+          </article>
+
+          <article class="service">
+            <div class="service__media reveal"><img src="assets/img/ceramic-1200.webp" srcset="assets/img/ceramic-800.webp 800w, assets/img/ceramic-1200.webp 1200w" sizes="(min-width: 62em) 40vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Krople wody na masce zabezpieczonej powłoką ceramiczną"></div>
+            <div class="service__body">
+              <h3>Powłoka ceramiczna</h3>
+              <p>Twarda, hydrofobowa warstwa na 3 do 5&nbsp;lat. Brud trzyma się słabiej, a&nbsp;mycie trwa krócej.</p>
+              <div class="service__foot"><p class="price">od 1&nbsp;800&nbsp;zł</p><a class="link" href="#rezerwacja" data-book="Powłoka ceramiczna">Zarezerwuj<span class="visually-hidden"> powłokę ceramiczną</span></a></div>
+            </div>
+          </article>
+
+          <article class="service">
+            <div class="service__media reveal"><img src="assets/img/correction-1200.webp" srcset="assets/img/correction-800.webp 800w, assets/img/correction-1200.webp 1200w" sizes="(min-width: 62em) 58vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Czarny lakier pod lampą inspekcyjną: po lewej z rysami, po prawej po korekcie"></div>
+            <div class="service__body">
+              <h3>Korekta lakieru</h3>
+              <p>Jedno- lub wieloetapowe polerowanie. Usuwamy rysy, hologramy i&nbsp;zmatowienia, zachowując zapas lakieru.</p>
+              <div class="service__foot"><p class="price">od 1&nbsp;200&nbsp;zł</p><a class="link" href="#rezerwacja" data-book="Korekta lakieru">Zarezerwuj<span class="visually-hidden"> korektę lakieru</span></a></div>
+            </div>
+          </article>
+
+          <article class="service">
+            <div class="service__media reveal"><img src="assets/img/ppf-1200.webp" srcset="assets/img/ppf-800.webp 800w, assets/img/ppf-1200.webp 1200w" sizes="(min-width: 62em) 58vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Przezroczysta folia PPF układana na masce perłowego auta"></div>
+            <div class="service__body">
+              <h3>Folia ochronna PPF</h3>
+              <p>Przezroczysta folia, która przyjmuje uderzenia kamieni zamiast lakieru. Drobne rysy znikają pod wpływem ciepła.</p>
+              <div class="service__foot"><p class="price">od 4&nbsp;500&nbsp;zł</p><a class="link" href="#rezerwacja" data-book="Folia ochronna PPF">Zarezerwuj<span class="visually-hidden"> folię ochronną PPF</span></a></div>
+            </div>
+          </article>
+
+          <article class="service">
+            <div class="service__media reveal"><img src="assets/img/headlight-1200.webp" srcset="assets/img/headlight-800.webp 800w, assets/img/headlight-1200.webp 1200w" sizes="(min-width: 62em) 40vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Zbliżenie na włączony reflektor czerwonego auta"></div>
+            <div class="service__body">
+              <h3>Renowacja reflektorów</h3>
+              <p>Szlifowanie, polerowanie i&nbsp;nowa warstwa UV. Klosze znów są przejrzyste, a&nbsp;światło sięga dalej.</p>
+              <div class="service__foot"><p class="price">od 250&nbsp;zł</p><a class="link" href="#rezerwacja" data-book="Renowacja reflektorów">Zarezerwuj<span class="visually-hidden"> renowację reflektorów</span></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Galeria ============ -->
+    <section class="section gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="title" id="gallery-title">Galeria</h2>
+          <div class="filters" role="group" aria-label="Filtruj zdjęcia">
+            <button type="button" class="filters__btn" data-filter="all" aria-pressed="true">Wszystkie</button>
+            <button type="button" class="filters__btn" data-filter="lakier" aria-pressed="false">Lakier</button>
+            <button type="button" class="filters__btn" data-filter="ochrona" aria-pressed="false">Ochrona</button>
+            <button type="button" class="filters__btn" data-filter="wnetrze" aria-pressed="false">Wnętrze</button>
+            <button type="button" class="filters__btn" data-filter="detale" aria-pressed="false">Detale</button>
+          </div>
+        </div>
+        <p class="visually-hidden" role="status" data-gallery-status></p>
+      </div>
+
+      <!-- Kafelki generuje script.js na podstawie tablicy GALLERY. -->
+      <ul class="gallery__grid" data-gallery></ul>
+      <noscript><p class="wrap">Galeria wymaga włączonej obsługi JavaScript.</p></noscript>
+    </section>
+
+    <!-- ============ Cennik ============ -->
+    <section class="section pricing" id="cennik" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="title" id="pricing-title">Pakiety</h2>
+          <fieldset class="size" data-size>
+            <legend>Wielkość auta</legend>
+            <label><input type="radio" name="size" value="0" checked><span>Kompakt</span></label>
+            <label><input type="radio" name="size" value="1"><span>Sedan, kombi</span></label>
+            <label><input type="radio" name="size" value="2"><span>SUV, van</span></label>
+          </fieldset>
+        </div>
+
+        <div class="plans">
+          <article class="plan">
+            <h3>Świeżość</h3>
+            <p class="plan__desc">Gruntowne czyszczenie w&nbsp;środku i&nbsp;na zewnątrz. Dobry wybór przed sezonem albo sprzedażą.</p>
+            <p class="plan__price" aria-live="polite"><span data-prices="790,890,1050">790</span>&nbsp;zł</p>
+            <ul class="plan__list">
+              <li>Mycie detailingowe i&nbsp;dekontaminacja</li>
+              <li>Wosk syntetyczny, ok. 4&nbsp;miesiące</li>
+              <li>Pranie tapicerki lub czyszczenie skóry</li>
+              <li>Czas realizacji: 1&nbsp;dzień</li>
+            </ul>
+            <a class="btn btn--line" href="#rezerwacja" data-book="Pakiet Świeżość">Wybierz Świeżość</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <p class="plan__badge">Polecany</p>
+            <h3>Połysk</h3>
+            <p class="plan__desc">Korekta i&nbsp;ceramika w&nbsp;jednym. Najczęściej wybierany przez właścicieli aut do pięciu lat.</p>
+            <p class="plan__price" aria-live="polite"><span data-prices="3200,3600,4200">3&nbsp;200</span>&nbsp;zł</p>
+            <ul class="plan__list">
+              <li>Wszystko z&nbsp;pakietu Świeżość</li>
+              <li>Jednoetapowa korekta lakieru</li>
+              <li>Powłoka ceramiczna na 3&nbsp;lata</li>
+              <li>Zabezpieczenie felg i&nbsp;szyb</li>
+              <li>Czas realizacji: 3&nbsp;dni</li>
+            </ul>
+            <a class="btn btn--gold" href="#rezerwacja" data-book="Pakiet Połysk">Wybierz Połysk</a>
+          </article>
+
+          <article class="plan">
+            <h3>Pancerz</h3>
+            <p class="plan__desc">Pełna ochrona nowego auta: folia tam, gdzie lecą kamienie, i&nbsp;ceramika na całości.</p>
+            <p class="plan__price" aria-live="polite"><span data-prices="9900,11500,13900">9&nbsp;900</span>&nbsp;zł</p>
+            <ul class="plan__list">
+              <li>Wieloetapowa korekta lakieru</li>
+              <li>Folia PPF: maska, zderzak, błotniki, lusterka</li>
+              <li>Powłoka ceramiczna na 5&nbsp;lat</li>
+              <li>Zabezpieczenie skóry i&nbsp;tkanin</li>
+              <li>Czas realizacji: 5&nbsp;do 6&nbsp;dni</li>
+            </ul>
+            <a class="btn btn--line" href="#rezerwacja" data-book="Pakiet Pancerz">Wybierz Pancerz</a>
+          </article>
+        </div>
+        <p class="pricing__note">Ceny brutto, zawierają 23% VAT.</p>
+      </div>
+    </section>
+
+    <!-- ============ Rezerwacja ============ -->
+    <section class="section booking" id="rezerwacja" aria-labelledby="booking-title">
+      <div class="wrap booking__grid">
+        <div class="booking__intro">
+          <h2 class="title" id="booking-title">Umów wizytę</h2>
+          <p>Zostaw dane i&nbsp;termin, który Ci pasuje.</p>
+          <ol class="steps">
+            <li><strong>Oddzwaniamy</strong> w&nbsp;ciągu jednego dnia roboczego i&nbsp;potwierdzamy termin.</li>
+            <li><strong>Oglądamy auto</strong> pod lampą i&nbsp;ustalamy zakres oraz cenę.</li>
+            <li><strong>Odbierasz samochód</strong> z&nbsp;raportem zdjęciowym i&nbsp;instrukcją pielęgnacji.</li>
+          </ol>
+        </div>
+
+        <div class="booking__panel">
+          <form class="form" novalidate data-form>
+            <p class="form__hint">Pola oznaczone gwiazdką są wymagane.</p>
+
+            <div class="field">
+              <label for="f-name">Imię i nazwisko *</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+              <p class="field__error" id="e-name"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">E-mail *</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email">
+              <p class="field__error" id="e-email"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Telefon *</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="np. 600 000 000" required aria-describedby="e-phone">
+              <p class="field__error" id="e-phone"></p>
+            </div>
+            <div class="field">
+              <label for="f-car">Marka i model auta *</label>
+              <input id="f-car" name="car" type="text" placeholder="np. BMW 3 Touring, 2019" required aria-describedby="e-car">
+              <p class="field__error" id="e-car"></p>
+            </div>
+            <div class="field">
+              <label for="f-service">Usługa *</label>
+              <select id="f-service" name="service" required aria-describedby="e-service">
+                <option value="">Wybierz z listy</option>
+                <optgroup label="Usługi">
+                  <option>Detailing zewnętrzny</option>
+                  <option>Detailing wnętrza</option>
+                  <option>Powłoka ceramiczna</option>
+                  <option>Korekta lakieru</option>
+                  <option>Folia ochronna PPF</option>
+                  <option>Renowacja reflektorów</option>
+                </optgroup>
+                <optgroup label="Pakiety">
+                  <option>Pakiet Świeżość</option>
+                  <option>Pakiet Połysk</option>
+                  <option>Pakiet Pancerz</option>
+                </optgroup>
+              </select>
+              <p class="field__error" id="e-service"></p>
+            </div>
+            <div class="field">
+              <label for="f-date">Preferowany termin *</label>
+              <input id="f-date" name="date" type="date" required aria-describedby="e-date">
+              <p class="field__error" id="e-date"></p>
+            </div>
+            <div class="field field--full">
+              <label for="f-message">Dodatkowe informacje</label>
+              <textarea id="f-message" name="message" rows="4" maxlength="600" placeholder="Na co mamy zwrócić uwagę?" aria-describedby="e-message"></textarea>
+              <p class="field__error" id="e-message"></p>
+            </div>
+
+            <div class="form__foot field--full">
+              <button class="btn btn--gold" type="submit" data-submit>Wyślij zgłoszenie</button>
+              <p class="form__demo">Wersja demonstracyjna: formularz sprawdza dane, ale nigdzie ich nie wysyła ani nie zapisuje.</p>
+            </div>
+          </form>
+
+          <div class="success" hidden tabindex="-1" role="status" data-success>
+            <svg class="success__icon" viewBox="0 0 56 64" aria-hidden="true"><path class="success__hex" d="M28 3 53 17.500v29L28 61 3 46.500v-29z"/><path class="success__tick" d="m17 33 8 8 15-17"/></svg>
+            <h3>Zgłoszenie przyjęte</h3>
+            <p data-success-text></p>
+            <dl class="success__list" data-success-list></dl>
+            <p class="form__demo">To symulacja. Żadne dane nie opuściły Twojej przeglądarki.</p>
+            <button class="btn btn--line" type="button" data-reset>Wyślij kolejne zgłoszenie</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Opinie ============ -->
+    <section class="section reviews" id="opinie" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="title" id="reviews-title">Opinie klientów</h2>
+          <p>Treści przykładowe, przygotowane na potrzeby projektu.</p>
+        </div>
+        <ul class="reviews__grid">
+          <li class="review review--lead">
+            <div class="stars" role="img" aria-label="Ocena 5 na 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <blockquote>Oddałem dziesięcioletnie auto z&nbsp;lakierem po myjni szczotkowej. Odebrałem samochód, przy którym sąsiad zapytał, kiedy kupiłem nowy.</blockquote>
+            <p class="review__by"><strong>Marek W.</strong> Korekta lakieru, Audi A6</p>
+          </li>
+          <li class="review">
+            <div class="stars" role="img" aria-label="Ocena 5 na 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <blockquote>Dostałam pomiar lakieru i&nbsp;szczerą radę, żeby nie robić pełnej korekty. Wyszło taniej, niż zakładałam.</blockquote>
+            <p class="review__by"><strong>Katarzyna L.</strong> Powłoka ceramiczna, Mazda&nbsp;6</p>
+          </li>
+          <li class="review">
+            <div class="stars" role="img" aria-label="Ocena 5 na 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <blockquote>Folia po roku i&nbsp;dwudziestu tysiącach kilometrów autostrady nadal niewidoczna. Zero odprysków.</blockquote>
+            <p class="review__by"><strong>Tomasz R.</strong> Folia PPF, Porsche Macan</p>
+          </li>
+          <li class="review">
+            <div class="stars" role="img" aria-label="Ocena 4 na 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg class="is-empty"><use href="#i-star"/></svg></div>
+            <blockquote>Wnętrze po dwójce dzieci i&nbsp;psie wygląda jak z&nbsp;salonu. Na termin czekałam trzy tygodnie, ale było warto.</blockquote>
+            <p class="review__by"><strong>Anna D.</strong> Detailing wnętrza, Volvo XC60</p>
+          </li>
+          <li class="review">
+            <div class="stars" role="img" aria-label="Ocena 5 na 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <blockquote>Reflektory były żółte i&nbsp;matowe. Po dwóch godzinach świecą jak nowe, a&nbsp;przegląd przeszedł bez uwag.</blockquote>
+            <p class="review__by"><strong>Piotr S.</strong> Renowacja reflektorów, Skoda Octavia</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <h2 class="title" id="faq-title">Najczęstsze pytania</h2>
+        <div class="accordion" data-accordion>
+          <div class="accordion__item">
+            <h3><button type="button" aria-expanded="true" aria-controls="faq-1" id="faq-b1">Ile trwa korekta lakieru?</button></h3>
+            <div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-b1"><div><p>Jednoetapowa zajmuje zwykle 1 do 2&nbsp;dni, wieloetapowa 3 do 4. Dokładny czas podajemy po oględzinach, bo zależy od twardości lakieru i&nbsp;głębokości rys.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-2" id="faq-b2">Czym różni się powłoka ceramiczna od folii PPF?</button></h3>
+            <div class="accordion__panel" id="faq-2" role="region" aria-labelledby="faq-b2"><div><p>Powłoka ułatwia mycie, pogłębia kolor i&nbsp;chroni przed chemią oraz promieniami UV. Nie zatrzyma jednak kamienia. Przed odpryskami chroni folia PPF. Najlepszy efekt daje połączenie obu rozwiązań.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-3" id="faq-b3">Czy nowe auto wymaga korekty przed ceramiką?</button></h3>
+            <div class="accordion__panel" id="faq-3" role="region" aria-labelledby="faq-b3"><div><p>Często tak, choć lekkiej. Rysy potrafią powstać już w&nbsp;transporcie i&nbsp;podczas mycia u&nbsp;dealera, a&nbsp;powłoka utrwala wszystko, co jest pod nią.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-4" id="faq-b4">Jak myć samochód po nałożeniu powłoki?</button></h3>
+            <div class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-b4"><div><p>Przez pierwsze 7&nbsp;dni nie myj go wcale. Później ręcznie, szamponem o&nbsp;neutralnym pH i&nbsp;na dwa wiadra. Omijaj myjnie szczotkowe. Instrukcję dostajesz przy odbiorze.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-5" id="faq-b5">Czy mogę zostawić auto na kilka dni?</button></h3>
+            <div class="accordion__panel" id="faq-5" role="region" aria-labelledby="faq-b5"><div><p>Tak. Samochody nocują w&nbsp;zamkniętej, monitorowanej hali, a&nbsp;na czas pobytu są ubezpieczone.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-6" id="faq-b6">Jak zmienić lub odwołać termin?</button></h3>
+            <div class="accordion__panel" id="faq-6" role="region" aria-labelledby="faq-b6"><div><p>Zadzwoń lub napisz najpóźniej 48&nbsp;godzin przed wizytą. Zmiana jest wtedy bezpłatna.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Stopka ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo" href="#gora" aria-label="DetailLab, początek strony"><svg class="logo__mark" aria-hidden="true"><use href="#i-hex"/></svg><span>DetailLab</span></a>
+          <p>Studio detailingu samochodowego w&nbsp;Warszawie.</p>
+          <ul class="social">
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (nowa karta)"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (nowa karta)"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube (nowa karta)"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Kontakt</h2>
+          <address>
+            ul. Polerska 12<br>Warszawa<br>
+            <a href="tel:+48220000000">+48 22 000 00 00</a><br>
+            <a href="mailto:kontakt@detaillab.example">kontakt@detaillab.example</a>
+          </address>
+        </div>
+        <div>
+          <h2>Godziny otwarcia</h2>
+          <dl class="hours">
+            <div><dt>Pon. do pt.</dt><dd>8:00–18:00</dd></div>
+            <div><dt>Sobota</dt><dd>9:00–14:00</dd></div>
+            <div><dt>Niedziela</dt><dd>nieczynne</dd></div>
+          </dl>
+        </div>
+        <nav aria-label="Nawigacja w stopce">
+          <h2>Na stronie</h2>
+          <ul>
+            <li><a href="#o-nas">O nas</a></li>
+            <li><a href="#uslugi">Usługi</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#cennik">Cennik</a></li>
+            <li><a href="#rezerwacja">Rezerwacja</a></li>
+            <li><a href="#opinie">Opinie</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> DetailLab. Wszelkie prawa zastrzeżone.</p>
+        <p>Projekt portfolio. DetailLab to fikcyjna firma. Wizualizacje oparte na modelu <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept" target="_blank" rel="noopener noreferrer">Car Concept</a> (Eric Chadwick, DGG), <a href="https://creativecommons.org/licenses/by/4.0/deed.pl" target="_blank" rel="noopener noreferrer">CC&nbsp;BY&nbsp;4.0</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#gora" aria-label="Wróć na górę strony" data-to-top><svg aria-hidden="true"><use href="#i-up"/></svg></a>
+
+  <!-- ============ Lightbox ============ -->
+  <dialog class="lightbox" aria-label="Podgląd zdjęcia" data-lightbox>
+    <button class="lightbox__btn lightbox__btn--close" type="button" aria-label="Zamknij podgląd" data-lb-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button class="lightbox__btn lightbox__btn--prev" type="button" aria-label="Poprzednie zdjęcie" data-lb-prev><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+    <figure>
+      <img alt="" data-lb-img>
+      <figcaption><span data-lb-caption></span><span class="lightbox__count" data-lb-count></span></figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__btn--next" type="button" aria-label="Następne zdjęcie" data-lb-next><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+  </dialog>
+</body>
+</html>
